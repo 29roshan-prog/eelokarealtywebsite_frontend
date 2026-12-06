@@ -1,0 +1,15 @@
+# Hostinger / Apache: send page URLs to the right app (website or admin)
+Options -MultiViews
+RewriteEngine On
+RewriteBase /
+
+# Real files and folders are served as they are
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# /admin and anything under it → admin panel
+RewriteRule ^admin(/.*)?$ admin/index.html [L]
+
+# everything else → website
+RewriteRule ^ index.html [L]
