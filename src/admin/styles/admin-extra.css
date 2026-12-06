@@ -1,0 +1,51 @@
+/* React admin additions */
+body.admin-body{min-height:100vh}
+.adm-nav a{position:relative;display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:13px;color:rgba(255,255,255,.72);font-size:.88rem;font-weight:500;transition:color .2s;isolation:isolate}
+.adm-nav a:hover{color:#fff;background:rgba(255,255,255,.05)}
+.adm-nav a.on{color:#fff}
+.adm-nav a.on svg{color:var(--gold-light)}
+.adm-nav a span{flex:1}
+.adm-nav a em{font-style:normal;font-size:.7rem;font-weight:700;min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center}
+.adm-nav-pill{position:absolute;inset:0;border-radius:13px;background:rgba(255,255,255,.13);box-shadow:inset 0 1px 0 rgba(255,255,255,.12);z-index:-1}
+.adm-brand{text-decoration:none}
+.adm-site{text-decoration:none}
+.adm-site.ghost{background:transparent;border:1px solid rgba(255,255,255,.14)}
+.adm-search{margin:0}
+.adm-drawer-scrim.show{display:block;position:fixed;inset:0;z-index:8990;background:rgba(10,30,30,.25)}
+.adm-drawer.open{transform:none}
+.tabs button{position:relative;isolation:isolate}
+.tabs button.on{background:transparent}
+.tab-pill{position:absolute;inset:0;border-radius:12px;background:#0f2626;z-index:-1}
+.tabs button.on span,.tabs button.on em{color:#fff}
+.ap-item{width:100%}
+.sd-ph{display:block}
+.sd-ph .img-ph{width:100%;height:100%}
+.mini-item{text-decoration:none;color:inherit}
+.skeleton{background:linear-gradient(100deg,rgba(255,255,255,.45) 20%,rgba(255,255,255,.85) 40%,rgba(255,255,255,.45) 60%);background-size:200% 100%;animation:shine 1.4s linear infinite;border-radius:22px}
+@keyframes shine{to{background-position:-200% 0}}
+.adm-body{padding-top:20px}
+.t-th .img-ph{width:100%;height:100%}
+.dw-img .img-ph{height:100%}
+@media(max-width:960px){
+  .adm .adm-side{transform:translateX(-120%);transition:transform .3s cubic-bezier(.2,.8,.2,1);z-index:9100}
+  .adm.nav-open .adm-side{transform:none}
+  .adm.nav-open .adm-scrim{display:block;position:fixed;inset:0;z-index:9050;background:rgba(10,30,30,.35)}
+}
+
+/* Login */
+.adm-login{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;position:relative;overflow:hidden;background:radial-gradient(circle at 15% 15%,rgba(196,165,90,.3),transparent 40%),linear-gradient(150deg,#0b2121,#163636 60%,#0f2a2a)}
+.adm-login-orbs span{position:absolute;border-radius:50%;filter:blur(80px);opacity:.55;animation:orbFloat 22s ease-in-out infinite alternate}
+.adm-login-orbs span:nth-child(1){width:420px;height:420px;background:#2f7a72;top:-120px;right:-80px}
+.adm-login-orbs span:nth-child(2){width:360px;height:360px;background:#c4a55a;bottom:-140px;left:-100px;animation-delay:-7s}
+.adm-login-orbs span:nth-child(3){width:300px;height:300px;background:#4a4aa0;bottom:10%;right:20%;animation-delay:-14s;opacity:.3}
+.adm-login-card{position:relative;width:min(420px,100%);padding:36px 32px;border-radius:28px;background:rgba(255,255,255,.12);backdrop-filter:blur(26px) saturate(170%);-webkit-backdrop-filter:blur(26px) saturate(170%);border:1px solid rgba(255,255,255,.22);box-shadow:0 30px 80px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.25);color:#fff}
+.adm-login-logo{display:flex;justify-content:center;margin-bottom:18px}.adm-login-logo img{height:64px}
+.adm-login-card h1{font-family:var(--serif);font-weight:400;font-size:1.8rem;text-align:center}
+.adm-login-card>p{text-align:center;color:rgba(255,255,255,.7);font-size:.88rem;margin:6px 0 22px}
+.adm-login-card label{color:rgba(255,255,255,.8)}
+.adm-login-card input{background:rgba(255,255,255,.92)}
+.adm-login-card .auth-submit{background:linear-gradient(135deg,var(--gold-light),var(--gold-dark));box-shadow:0 10px 26px rgba(196,165,90,.4)}
+.adm-login-card .enq-error{color:#ffb4b4}
+.adm-login-card .pw-eye{color:var(--teal)}
+.adm-login-note{font-size:.74rem;color:rgba(255,255,255,.55);text-align:center;margin-top:16px;line-height:1.6}
+.adm-login-note code{background:rgba(255,255,255,.12);padding:1px 6px;border-radius:6px}
